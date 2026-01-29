@@ -1,3 +1,6 @@
+# ==============================
+# 你提供的原始配置 (保持不变)
+# ==============================
 modelsim/build*
 modelsim/work/
 modelsim/wlft*
@@ -37,3 +40,15 @@ logs
 # Ignore Bender dependencies
 deps
 
+# ==============================
+# 👇 新增：Cocotb & Verilator 专用 👇
+# ==============================
+# Cocotb 默认编译目录
+sim_build/
+
+# 根目录下的波形文件 (防止漏网之鱼)
+*.vcd
+*.fst
+
+# Cocotb 测试结果汇总
+results.xml
